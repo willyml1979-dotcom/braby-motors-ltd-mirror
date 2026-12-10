@@ -1,6 +1,6 @@
 {
   "dealership": "Braby Motors Ltd",
-  "generated_at": "2026-11-18T19:00:00",
+  "generated_at": "2026-12-10T11:16:39",
   "vehicle_count": 70,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -17,36 +17,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 GMC SIERRA 1500SLT All Terrain Leather Sunroof 5.3L",
-      "vin": "3GTU2NEC5JG458383",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/3b45538f233d.html",
+      "name": "2018 RAM 1500Lifted Sport Night Edition Leather Sunroof",
+      "vin": "1C6RR7MT6JS272463",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/18bd6f1dfae3.html",
       "year": 2018,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 32995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 TOYOTA TACOMATRD Sport V6 Double Cab 6 Foot Box",
-      "vin": "5TFDZ5BN0KX040103",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/681c327fe1c4.html",
-      "year": 2019,
-      "make": "TOYOTA",
-      "model": "Tacoma",
-      "condition": "used",
-      "price": 40995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 RAM 1500Rebel",
-      "vin": "1C6SRFET7LN147662",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/e53a059ce132.html",
-      "year": 2020,
       "make": "RAM",
-      "model": "1500",
+      "model": "1500Lifted Sport Night Edition Leather Sunroof",
       "condition": "used",
-      "price": 34995.0,
+      "price": 30895.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 FORD F-150XLT Extended Cab Longbox 5.0L V8",
+      "vin": "1FTFX1E52KKE42995",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/68b623c22a4e.html",
+      "year": 2019,
+      "make": "FORD",
+      "model": "F-150",
+      "condition": "used",
+      "price": 31995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 RAM 3500Laramie Dually Longbox",
+      "vin": "3C63RRJL8KG515656",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/dd3fc391c3a0.html",
+      "year": 2019,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "used",
+      "price": 55995.0,
       "price_currency": "CAD"
     },
     {
@@ -57,7 +57,18 @@
       "make": "RAM",
       "model": "2500",
       "condition": "used",
-      "price": 50995.0,
+      "price": 49995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 RAM 3500Tradesman",
+      "vin": "3C63R3CL8LG270952",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/29b4a1568ffb.html",
+      "year": 2020,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "used",
+      "price": 42995.0,
       "price_currency": "CAD"
     },
     {
@@ -68,29 +79,7 @@
       "make": "TOYOTA",
       "model": "Tacoma",
       "condition": "used",
-      "price": 39995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 CHEVROLET COLORADOZR2",
-      "vin": "1GCGTEENXM1133517",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/133b43aad48e.html",
-      "year": 2021,
-      "make": "CHEVROLET",
-      "model": "Colorado",
-      "condition": "used",
-      "price": 46995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 FORD EXPLORERST AWD Leather Local Clean Carfax",
-      "vin": "1FM5K8GC6MGC14112",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/9ade8721dc3b.html",
-      "year": 2021,
-      "make": "FORD",
-      "model": "Explorer",
-      "condition": "used",
-      "price": 32495.0,
+      "price": 39874.0,
       "price_currency": "CAD"
     },
     {
@@ -127,14 +116,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 RAM 1500Limited Hemi Rambox Fuel Wheels",
-      "vin": "1C6SRFHTXNN167029",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/26f6b6cfdf7f.html",
+      "name": "2022 RAM 3500Laramie",
+      "vin": "3C63R3EL8NG338649",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/4e41e64a9140.html",
       "year": 2022,
       "make": "RAM",
-      "model": "1500",
+      "model": "3500",
       "condition": "used",
-      "price": 40995.0,
+      "price": 66995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 CHRYSLER GRAND CARAVANSXT Heated Seats Stow-N-Go",
+      "vin": "2C4RC1ZG9PR591529",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/74a7e7df0b23.html",
+      "year": 2023,
+      "make": "CHRYSLER",
+      "model": "Grand Caravan",
+      "condition": "used",
+      "price": 31995.0,
       "price_currency": "CAD"
     },
     {
@@ -145,7 +145,7 @@
       "make": "FORD",
       "model": "F-150",
       "condition": "used",
-      "price": 45995.0,
+      "price": 44995.0,
       "price_currency": "CAD"
     },
     {
@@ -178,7 +178,7 @@
       "make": "JEEP",
       "model": "Wrangler",
       "condition": "used",
-      "price": 38756.0,
+      "price": 37446.0,
       "price_currency": "CAD"
     },
     {
@@ -189,18 +189,18 @@
       "make": "JEEP",
       "model": "Wrangler",
       "condition": "used",
-      "price": 46995.0,
+      "price": 43998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 RAM 1500 CLASSICTradesman Quad Cab HEMI",
-      "vin": "1C6RR7FT4PS591088",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/82bc7c7385bd.html",
+      "name": "2023 RAM 1500 CLASSICExpress",
+      "vin": "3C6RR7KT9PG667045",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/0600a64f6328.html",
       "year": 2023,
       "make": "RAM",
       "model": "1500 Classic",
       "condition": "used",
-      "price": 34495.0,
+      "price": 39887.0,
       "price_currency": "CAD"
     },
     {
@@ -233,7 +233,7 @@
       "make": "FORD",
       "model": "Expedition",
       "condition": "used",
-      "price": 68995.0,
+      "price": 66674.0,
       "price_currency": "CAD"
     },
     {
@@ -259,28 +259,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 RAM 1500Sport 6 Inch lift, Moto Metal Wheels, on 35s",
-      "vin": "1C6SRFVTXRN124014",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/0bddf87ea18f.html",
-      "year": 2024,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 59995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 RAM 3500Big Horn Dually Sport",
-      "vin": "3C63RRHL7RG108427",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/1bbc3169ce74.html",
-      "year": 2024,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 64995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 RAM 3500Tradesman Shortbox Cummins Diesel",
       "vin": "3C63R3CL5RG326368",
       "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/9a12d14b63b5.html",
@@ -289,6 +267,17 @@
       "model": "3500",
       "condition": "used",
       "price": 65994.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 NISSAN ROGUESV Moonroof",
+      "vin": "JN8BT3BB7SW164835",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/d41e6accdbd5.html",
+      "year": 2025,
+      "make": "NISSAN",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 30995.0,
       "price_currency": "CAD"
     },
     {
@@ -311,17 +300,6 @@
       "model": "1500",
       "condition": "used",
       "price": 59990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 RAM 2500Big Horn Shortbox Gas",
-      "vin": "3C6UR5DJ7SG540670",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/1d0f2c9b78f7.html",
-      "year": 2025,
-      "make": "RAM",
-      "model": "2500",
-      "condition": "used",
-      "price": 54995.0,
       "price_currency": "CAD"
     },
     {
@@ -369,6 +347,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 JEEP COMPASSNorth 4x4",
+      "vin": "3C4NJDBN9TT152949",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/450d6afed39d.html",
+      "year": 2026,
+      "make": "JEEP",
+      "model": "Compass",
+      "condition": "used",
+      "price": 39090.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 JEEP GRAND WAGONEERLimited Altitude 4x4",
       "vin": "1C4SJVBPXTS202205",
       "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/ad3ed086c259.html",
@@ -388,6 +377,17 @@
       "model": "1500",
       "condition": "used",
       "price": 74995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500Tungsten 4x4 Crew Cab 5'7 Box",
+      "vin": "1C6SRFKP5TN284770",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/used/f021b8e450f0.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 84995.0,
       "price_currency": "CAD"
     },
     {
