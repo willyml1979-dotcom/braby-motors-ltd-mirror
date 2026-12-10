@@ -1,6 +1,6 @@
 {
   "dealership": "Braby Motors Ltd",
-  "generated_at": "2026-12-10T11:16:39",
+  "generated_at": "2026-12-10T11:47:04",
   "vehicle_count": 70,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -365,7 +365,7 @@
       "make": "JEEP",
       "model": "Grand Wagoneer",
       "condition": "new",
-      "price": 95680.0,
+      "price": 93680.0,
       "price_currency": "CAD"
     },
     {
@@ -402,6 +402,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 RAM 1500Sport 4x4 Crew Cab 5'7 Box",
+      "vin": "1C6SRFVT0TN332703",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/d2f47a82c52d.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 85465.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 RAM 1500Tungsten 4x4 Crew Cab 5'7 Box",
       "vin": "1C6SRFKP3TN297341",
       "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/23e8558a6186.html",
@@ -410,17 +421,6 @@
       "model": "1500",
       "condition": "new",
       "price": 106170.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500Tungsten 4x4 Crew Cab 5'7 Box",
-      "vin": "1C6SRFKP4TN397285",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/059fd40db71e.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 107484.0,
       "price_currency": "CAD"
     },
     {
@@ -436,17 +436,6 @@
     },
     {
       "name": "2026 RAM 3500Laramie 4x4 Crew Cab 6'4 Box",
-      "vin": "3C63R3EL2TG332102",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/ddd187a56085.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 102920.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 3500Laramie 4x4 Crew Cab 6'4 Box",
       "vin": "3C63R3EL3TG346204",
       "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/bf7ebf07c49a.html",
       "year": 2026,
@@ -458,17 +447,6 @@
     },
     {
       "name": "2026 RAM 3500Laramie 4x4 Crew Cab 6'4 Box",
-      "vin": "3C63R3EL4TG348043",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/ce3d471621e2.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 111695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 3500Laramie 4x4 Crew Cab 6'4 Box",
       "vin": "3C63R3EL5TG346205",
       "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/6fd0bc5552e0.html",
       "year": 2026,
@@ -476,28 +454,6 @@
       "model": "3500",
       "condition": "new",
       "price": 111390.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 3500Laramie 4x4 Crew Cab 6'4 Box",
-      "vin": "3C63R3EL8TG346201",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/ab6b28bd98c7.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 105320.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 3500Laramie 4x4 Crew Cab 6'4 Box",
-      "vin": "3C63R3ELXTG346202",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/d229d30ae8ae.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 106015.0,
       "price_currency": "CAD"
     },
     {
@@ -523,28 +479,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 3500Laramie 4x4 Crew Cab 8' Box",
-      "vin": "3C63R3JL9TG336735",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/a69e02ce432f.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 112390.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 3500Laramie 4x4 Crew Cab 8' Box",
-      "vin": "3C63R3JLXTG336730",
-      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/3fce2ba740a4.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 105505.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 RAM 3500Limited 4x4 Mega Cab 6'4 Box",
       "vin": "3C63R3PL8TG285431",
       "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/a4bc896626f2.html",
@@ -553,6 +487,17 @@
       "model": "3500",
       "condition": "new",
       "price": 119025.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 JEEP WRANGLERRubicon X 4 Door 4x4",
+      "vin": "1C4RJXFG6VW588136",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/e3f344e15639.html",
+      "year": 2027,
+      "make": "JEEP",
+      "model": "Wrangler",
+      "condition": "new",
+      "price": 85220.0,
       "price_currency": "CAD"
     },
     {
@@ -575,6 +520,17 @@
       "model": "1500",
       "condition": "new",
       "price": 96366.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500Rebel 4x4 Crew Cab 5'7 Box",
+      "vin": "1C6SRFLT8VN594443",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/bec878c95376.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 93215.0,
       "price_currency": "CAD"
     },
     {
@@ -608,6 +564,17 @@
       "model": "1500",
       "condition": "new",
       "price": 93495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500Sport 4x4 Crew Cab 5'7 Box",
+      "vin": "1C6SRFVT6VN620146",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/7579689ee3e9.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 86705.0,
       "price_currency": "CAD"
     },
     {
@@ -652,6 +619,17 @@
       "model": "3500",
       "condition": "new",
       "price": 95350.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 3500Big Horn 4x4 Crew Cab 8' Box",
+      "vin": "3C63R3HL1VG428818",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/b747632e2afa.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 98460.0,
       "price_currency": "CAD"
     },
     {
@@ -751,6 +729,28 @@
       "model": "3500",
       "condition": "new",
       "price": 109520.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 3500Limited 4x4 Mega Cab 6'4 Box",
+      "vin": "3C63R3PL9VG411573",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/9659a66da45e.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 126960.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 3500Limited 4x4 Crew Cab 8' Box",
+      "vin": "3C63R3RL6VG405646",
+      "url": "https://willyml1979-dotcom.github.io/braby-motors-ltd-mirror/new/3c85d45d7708.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 124950.0,
       "price_currency": "CAD"
     },
     {
